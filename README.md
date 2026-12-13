@@ -5,6 +5,16 @@
 [![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-%3E%3D0.2.0-4f46e5)](https://github.com/deepseek-ai/dsh)
 [![QQ Bot API](https://img.shields.io/badge/QQ%20Bot%20API-v2%20C2C-00CAFC)](https://q.qq.com/)
 
+## 📌 项目状态：停止维护（存档）
+
+> **DeepSeek Harness 0.3.0 起官方已上线 IM 连接器，本项目停止维护，不再适配 DeepSeek Harness 的后续更新。**
+
+- **缘由**：DeepSeek Harness 0.3.0（`v0.3.0-rc.1`，2026-12-12 发布）新增**IM 即时通讯插件（实验性）**，官方原生支持 **QQ**、Telegram、飞书与 Lark：可扫码创建或绑定机器人，在群聊和私聊中向智能体发起任务、收发文本、富文本及媒体消息。本项目「QQ 单聊远程控制 DSH 会话」的核心场景已被官方实现覆盖。【文档明写】见 [v0.3.0-rc.1 Release Notes](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1)
+- **维护基线**：本项目最后验证适配的 DSH 版本为 **`0.2.2-rc.5`**；0.3.0 的 Cordis 4.0 升级、Session 插件职责拆分等破坏性变更不再跟进。
+- **后续处理**：仓库转为存档状态，代码与文档保留作参考；DSH `0.2.2-rc.5` 宿主上的既有安装可继续使用。需要官方 IM 接入的用户请直接使用 DSH 官方 IM 插件。
+
+---
+
 DeepSeek Harness × QQ 官方机器人桥接插件 —— 用 **QQ 单聊（C2C）** 远程控制 DeepSeek Harness (DSH) 中已有的工作区与会话：整回合流式输出、Markdown 排版、交互式审批/提问卡片、双向文件/图片收发与中文斜杠命令系统。
 
 > [!IMPORTANT]
