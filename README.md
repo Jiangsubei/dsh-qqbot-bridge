@@ -9,9 +9,13 @@
 
 > **DeepSeek Harness 0.3.0 起官方已上线 IM 连接器，本项目停止维护，不再适配 DeepSeek Harness 的后续更新。**
 
-- **缘由**：DeepSeek Harness 0.3.0（`v0.3.0-rc.1`，2026-12-12 发布）新增**IM 即时通讯插件（实验性）**，官方原生支持 **QQ**、Telegram、飞书与 Lark：可扫码创建或绑定机器人，在群聊和私聊中向智能体发起任务、收发文本、富文本及媒体消息。本项目「QQ 单聊远程控制 DSH 会话」的核心场景已被官方实现覆盖。【文档明写】见 [v0.3.0-rc.1 Release Notes](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1)
+- **缘由**：DeepSeek Harness 0.3.0 系列（`v0.3.0-rc.1`，2026-12-12 发布）新增**IM 即时通讯插件（实验性）**，可扫码创建或绑定机器人，在群聊和私聊中向智能体发起任务、收发文本、富文本及媒体消息；`0.3.0-rc.3` 组合包实际包含 **QQ** 与 **飞书/Lark** 两个平台适配器。本项目「QQ 单聊远程控制 DSH 会话」的核心场景已被官方实现覆盖。【文档明写】见 [v0.3.0-rc.1 Release Notes](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1)
 - **维护基线**：本项目最后验证适配的 DSH 版本为 **`0.2.2-rc.5`**；0.3.0 的 Cordis 4.0 升级、Session 插件职责拆分等破坏性变更不再跟进。
-- **后续处理**：仓库转为存档状态，代码与文档保留作参考；DSH `0.2.2-rc.5` 宿主上的既有安装可继续使用。需要官方 IM 接入的用户请直接使用 DSH 官方 IM 插件。
+- **后续处理**：仓库转为存档状态，代码与文档保留作参考；DSH `0.2.2-rc.5` 宿主上的既有安装可继续使用。需要官方 IM 接入的用户请改用 DSH 官方 IM 插件——**该组合包不随 DSH 预装，需要显式安装**：
+  - **桌面端**：插件页 → 添加插件 → 输入 `@deepseek-ai/dsh-im-bundle@0.3.0-rc.3`（请安装与当前 DSH 版本一致的版本号）
+  - **CLI（web profile）**：`dsh plugin --profile web add @deepseek-ai/dsh-im-bundle@0.3.0-rc.3`
+  - 安装完成后侧边栏会出现**机器人**页面，用飞书/Lark 或手机 QQ 扫码创建或绑定机器人。
+  - ⚠️ **务必带版本号**：npm 上该包的 `latest` 标签目前仍指向 `0.2.3-alpha.3`，0.3.0 系列在 `next` 标签下；只输入包名可能装到旧版本，进而因版本不兼容导致安装失败。
 
 ---
 
